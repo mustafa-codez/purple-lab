@@ -1,0 +1,16 @@
+# VM images / snapshots — too large and not meant for version control
+*.ova
+*.ovf
+*.vmdk
+*.vdi
+*.vbox
+*.vmx.lck
+
+# Secrets / lab credentials — never commit these
+*.env
+credentials.txt
+secrets.*
+
+# OS junk
+.DS_Store
+Thumbs.db
